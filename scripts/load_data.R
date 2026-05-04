@@ -1,6 +1,5 @@
 library(readr)
 All_Pokemon <- read_csv("data/All_Pokemon.csv")
-View(All_Pokemon)
 
 library(tidyverse)
 dataset <- All_Pokemon %>% 
